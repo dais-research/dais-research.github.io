@@ -15,10 +15,10 @@ ko:
     main:
       - name: 소개
         url: /#about
-        weight: 10
+        weight: 15
       - name: 뉴스
         url: /#news
-        weight: 15
+        weight: 10
       - name: 과제
         url: /#projects
         weight: 20
@@ -49,10 +49,10 @@ en:
     main:
       - name: About
         url: /en/#about
-        weight: 10
+        weight: 15
       - name: News
         url: /en/#news
-        weight: 15
+        weight: 10
       - name: Publications
         url: /en/#publications
         weight: 20

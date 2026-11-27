@@ -6,28 +6,6 @@ type: landing
 
 sections:
   # ─────────────────────────────────────────────────────────────────────────
-  # ABOUT THE GROUP (landing hero)
-  # ─────────────────────────────────────────────────────────────────────────
-  - block: markdown
-    id: about
-    content:
-      title: 'About'
-      subtitle: 'Data · Analysis · Intelligence · System'
-      text: |-
-        **DAIS** is an AI and data science research group within
-        the Energy Platform Research Laboratory at the Korea Institute of
-        Energy Research (KIER). We use complex, real-world data from energy and
-        scientific research as both a starting point and a testbed for studying
-        generalizable AI methodologies, including machine learning, scientific
-        document understanding, knowledge-based reasoning, and AI agents. Rather
-        than building one-off solutions for individual projects, we develop models,
-        evaluation methods, and data-processing pipelines that can transfer across
-        scientific and industrial domains, connecting methodological advances with
-        academic contributions and practical research tools.
-    design:
-      columns: '1'
-
-  # ─────────────────────────────────────────────────────────────────────────
   # NEWS (awards, paper acceptances; newest first)
   # ─────────────────────────────────────────────────────────────────────────
   - block: markdown
@@ -106,6 +84,28 @@ sections:
           Paper: <em>Comparing SHAP and CRAFT Across Architectures for PEMFC SEM Images</em>
           · <a href="/publications/kips2026-shap-craft/" class="underline">View paper →</a>
         </p>
+    design:
+      columns: '1'
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # ABOUT THE GROUP
+  # ─────────────────────────────────────────────────────────────────────────
+  - block: markdown
+    id: about
+    content:
+      title: 'About'
+      subtitle: 'Data · Analysis · Intelligence · System'
+      text: |-
+        **DAIS** is an AI and data science research group within
+        the Energy Platform Research Laboratory at the Korea Institute of
+        Energy Research (KIER). We use complex, real-world data from energy and
+        scientific research as both a starting point and a testbed for studying
+        generalizable AI methodologies, including machine learning, scientific
+        document understanding, knowledge-based reasoning, and AI agents. Rather
+        than building one-off solutions for individual projects, we develop models,
+        evaluation methods, and data-processing pipelines that can transfer across
+        scientific and industrial domains, connecting methodological advances with
+        academic contributions and practical research tools.
     design:
       columns: '1'
 
