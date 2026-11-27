@@ -11,10 +11,10 @@ sections:
   - block: markdown
     id: about
     content:
-      title: 'DAIS Research Group'
+      title: 'About'
       subtitle: 'Data · Analysis · Intelligence · System'
       text: |-
-        The **DAIS Research Group** is an AI and data science research group within
+        **DAIS** is an AI and data science research group within
         the Energy Platform Research Laboratory at the Korea Institute of
         Energy Research (KIER). We use complex, real-world data from energy and
         scientific research as both a starting point and a testbed for studying
@@ -53,7 +53,7 @@ sections:
   - block: markdown
     id: news
     content:
-      title: 'Group News'
+      title: 'News'
       subtitle: ''
       text: |-
         <p class="text-sm font-semibold opacity-60 mb-3">November 6, 2026</p>

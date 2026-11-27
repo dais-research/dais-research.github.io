@@ -16,6 +16,9 @@ ko:
       - name: 소개
         url: /#about
         weight: 10
+      - name: 뉴스
+        url: /#news
+        weight: 15
       - name: 과제
         url: /#projects
         weight: 20
@@ -47,6 +50,9 @@ en:
       - name: About
         url: /en/#about
         weight: 10
+      - name: News
+        url: /en/#news
+        weight: 15
       - name: Publications
         url: /en/#publications
         weight: 20
