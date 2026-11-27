@@ -24,26 +24,6 @@ sections:
         evaluation methods, and data-processing pipelines that can transfer across
         scientific and industrial domains, connecting methodological advances with
         academic contributions and practical research tools.
-
-        ### Data → Analysis → Intelligence → System
-
-        - **D — Data.** Collecting and organizing the diverse research data that
-          arises in the field — unstructured documents (PDFs, reports, papers),
-          experimental and process measurements, and more.
-        - **A — Analysis.** Structure analysis and information extraction from
-          documents; preprocessing of experimental and process data into shapes
-          downstream models can use.
-        - **I — Intelligence.** Classification, summarization, search, and
-          recommendation over large document and data collections; prediction and
-          fitting models for experimental and process data; robust learning methods
-          combined with domain knowledge.
-        - **S — System.** Turning models and analyses into research tools other
-          researchers can apply to their own data, with reproducible analysis code
-          and data-processing pipelines.
-
-        We collaborate with other groups within KIER and with external partners,
-        organizing our work as reusable code and workflows rather than one-off
-        solutions tied to a single project.
     design:
       columns: '1'
 
@@ -126,6 +106,35 @@ sections:
           Paper: <em>Comparing SHAP and CRAFT Across Architectures for PEMFC SEM Images</em>
           · <a href="/publications/kips2026-shap-craft/" class="underline">View paper →</a>
         </p>
+    design:
+      columns: '1'
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # APPROACH (Data → Analysis → Intelligence → System)
+  # ─────────────────────────────────────────────────────────────────────────
+  - block: markdown
+    id: approach
+    content:
+      title: 'Data → Analysis → Intelligence → System'
+      subtitle: ''
+      text: |-
+        - **D — Data.** Collecting and organizing the diverse research data that
+          arises in the field — unstructured documents (PDFs, reports, papers),
+          experimental and process measurements, and more.
+        - **A — Analysis.** Structure analysis and information extraction from
+          documents; preprocessing of experimental and process data into shapes
+          downstream models can use.
+        - **I — Intelligence.** Classification, summarization, search, and
+          recommendation over large document and data collections; prediction and
+          fitting models for experimental and process data; robust learning methods
+          combined with domain knowledge.
+        - **S — System.** Turning models and analyses into research tools other
+          researchers can apply to their own data, with reproducible analysis code
+          and data-processing pipelines.
+
+        We collaborate with other groups within KIER and with external partners,
+        organizing our work as reusable code and workflows rather than one-off
+        solutions tied to a single project.
     design:
       columns: '1'
 
