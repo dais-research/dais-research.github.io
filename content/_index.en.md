@@ -329,4 +329,27 @@ sections:
         For meetings or collaboration discussions, please contact us by email.
     design:
       columns: '1'
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # PARTNERS (협력 기관, 로고 밑에 기관마다 관계를 적는다)
+  # ─────────────────────────────────────────────────────────────────────────
+  - block: markdown
+    id: partners
+    content:
+      title: 'Partners'
+      subtitle: ''
+      text: |-
+        <div class="not-prose partner-strip media-wide">
+          <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="Hanyang University" width="708" height="144" loading="lazy" /></span>
+          </a>
+          <a class="partner" href="https://plus.cnu.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/cnu.webp" alt="Chungnam National University" width="417" height="144" loading="lazy" /></span>
+          </a>
+          <a class="partner" href="https://www.koreatech.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/koreatech.webp" alt="Korea University of Technology and Education" width="445" height="144" loading="lazy" /></span>
+          </a>
+        </div>
+    design:
+      columns: '1'
 ---

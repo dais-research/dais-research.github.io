@@ -349,4 +349,27 @@ sections:
         성적증명서, 연구계획서를 메일로 보내주세요.
     design:
       columns: '1'
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # PARTNERS (협력 기관, 로고 밑에 기관마다 관계를 적는다)
+  # ─────────────────────────────────────────────────────────────────────────
+  - block: markdown
+    id: partners
+    content:
+      title: '협력 기관'
+      subtitle: ''
+      text: |-
+        <div class="not-prose partner-strip media-wide">
+          <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="한양대학교" width="708" height="144" loading="lazy" /></span>
+          </a>
+          <a class="partner" href="https://plus.cnu.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/cnu.webp" alt="충남대학교" width="417" height="144" loading="lazy" /></span>
+          </a>
+          <a class="partner" href="https://www.koreatech.ac.kr/" target="_blank" rel="noopener">
+            <span class="partner-mark"><img src="/media/partners/koreatech.webp" alt="한국기술교육대학교" width="445" height="144" loading="lazy" /></span>
+          </a>
+        </div>
+    design:
+      columns: '1'
 ---
