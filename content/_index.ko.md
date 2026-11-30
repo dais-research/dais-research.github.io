@@ -366,9 +366,12 @@ sections:
           <a class="partner" href="https://www.koreatech.ac.kr/" target="_blank" rel="noopener">
             <span class="partner-mark"><img src="/media/partners/koreatech.webp" alt="한국기술교육대학교" width="445" height="144" loading="lazy" /></span>
           </a>
-          <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
-            <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="한양대학교" width="708" height="144" loading="lazy" /></span>
-          </a>
+          <div class="partner-item">
+            <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
+              <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="한양대학교" width="708" height="144" loading="lazy" /></span>
+            </a>
+            <p class="partner-note"><a href="https://nongaussian.github.io/" target="_blank" rel="noopener">빅데이터마이닝연구실</a><a href="https://github.com/hyerica-bdml" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
         </div>
     design:
       columns: '1'

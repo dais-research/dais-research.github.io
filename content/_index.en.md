@@ -343,9 +343,12 @@ sections:
           <a class="partner" href="https://plus.cnu.ac.kr/" target="_blank" rel="noopener">
             <span class="partner-mark"><img src="/media/partners/cnu.webp" alt="Chungnam National University" width="417" height="144" loading="lazy" /></span>
           </a>
-          <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
-            <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="Hanyang University" width="708" height="144" loading="lazy" /></span>
-          </a>
+          <div class="partner-item">
+            <a class="partner" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener">
+              <span class="partner-mark"><img src="/media/partners/hanyang.webp" alt="Hanyang University" width="708" height="144" loading="lazy" /></span>
+            </a>
+            <p class="partner-note"><a href="https://nongaussian.github.io/" target="_blank" rel="noopener">Big Data Mining Research Group</a><a href="https://github.com/hyerica-bdml" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
           <a class="partner" href="https://www.koreatech.ac.kr/" target="_blank" rel="noopener">
             <span class="partner-mark"><img src="/media/partners/koreatech.webp" alt="Korea University of Technology and Education" width="445" height="144" loading="lazy" /></span>
           </a>

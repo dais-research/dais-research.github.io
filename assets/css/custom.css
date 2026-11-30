@@ -118,9 +118,10 @@ html[lang^="ko"] body {
 /* ───────────────────────────────────────────────────────────────────────────
    협력 기관
    홈 맨 아래(연락처 다음)에 협력 기관 로고를 한 줄에 놓는다.
-   기관마다 관계(공동연구, 현장실습)가 다르지만 로고 밑에 적지 않는다.
-   적으면 셋 중 하나만 글이 달라 서열처럼 읽히고, 관계는 뉴스와 구성원
-   칸에 이미 나온다.
+   기관마다 관계(공동연구, 현장실습)가 다르지만 관계는 로고 밑에 적지
+   않는다. 관계는 뉴스와 구성원 칸에 이미 나온다.
+   한양대는 학교 안의 한 연구실(빅데이터마이닝연구실)과 협력하므로, 그
+   연구실 이름과 GitHub 링크만 로고 밑에 작게 둔다(2026-11-30).
    로고는 높이를 3rem 으로 같게 맞추고 폭은 로고 비율을 따른다. 같은 크기
    칸에 넣으면 가로로 긴 로고만 작아진다. 색은 학교가 정한 그대로 둔다
    (한국기술교육대학교 UI 규정이 비율, 간격, 색을 바꾸지 말라고 정함).
@@ -131,8 +132,28 @@ html[lang^="ko"] body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: flex-start;
   gap: 1.25rem 2rem;
   margin-top: 0.5rem;
+}
+.partner-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+.partner-note {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+.partner-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .partner-strip a.partner {
   display: block;
