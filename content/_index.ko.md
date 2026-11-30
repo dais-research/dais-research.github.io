@@ -207,7 +207,7 @@ sections:
       title: '구성원'
       subtitle: ''
       text: |-
-        ### Principal Investigator (PI)
+        ### 연구책임자
 
         <div class="media-wide flex justify-center mt-6 mb-12">
           <div class="text-center w-56">
@@ -226,7 +226,7 @@ sections:
           </div>
         </div>
 
-        ### 학부 인턴 (Undergraduate Interns)
+        ### 학부 인턴
 
         <div class="media-wide flex flex-wrap justify-center gap-10 mt-6 mb-12">
           <div class="text-center w-56">
@@ -265,7 +265,7 @@ sections:
           </div>
         </div>
 
-        ### 이전 구성원 (Alumni)
+        ### 이전 구성원
 
         <div class="media-wide flex flex-wrap justify-center gap-10 mt-6">
           <div class="text-center w-56">
