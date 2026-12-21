@@ -230,6 +230,22 @@ sections:
 
         <div class="media-wide flex flex-wrap justify-center gap-10 mt-6 mb-12">
           <div class="text-center w-56">
+            <img src="/media/authors/jinsu.webp" alt="김진수"
+                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
+            <h4 class="text-xl font-semibold mb-1">김진수</h4>
+            <p class="text-sm opacity-75 mb-2">학부 인턴 <span class="nowrap">(2026-12 ~ 2027-06)</span></p>
+            <p class="text-sm">
+              충남대학교<br/>
+              인공지능학과<br/>
+              <span class="opacity-75">RAG, 뉴럴 메모리</span>
+            </p>
+            <p class="text-sm mt-2">
+              <a href="https://github.com/dev-jake-kim" target="_blank" rel="noopener"
+                 class="hover:underline">GitHub ↗</a>
+            </p>
+          </div>
+
+          <div class="text-center w-56">
             <img src="/media/authors/dongwan.webp" alt="유동완"
                  class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
             <h4 class="text-xl font-semibold mb-1">유동완</h4>

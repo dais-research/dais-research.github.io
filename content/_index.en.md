@@ -235,6 +235,21 @@ sections:
           </div>
 
           <div class="text-center w-56">
+            <img src="/media/authors/jinsu.webp" alt="Jinsu Kim"
+                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
+            <h4 class="text-xl font-semibold mb-1">Jinsu Kim</h4>
+            <p class="text-sm opacity-75 mb-2">Research Intern <span class="nowrap">(2026-12 – 2027-06)</span></p>
+            <p class="text-sm">
+              Chungnam National University<br/>
+              <span class="opacity-75">RAG · Neural Memory</span>
+            </p>
+            <p class="text-sm mt-2">
+              <a href="https://github.com/dev-jake-kim" target="_blank" rel="noopener"
+                 class="hover:underline">GitHub ↗</a>
+            </p>
+          </div>
+
+          <div class="text-center w-56">
             <img src="/media/authors/dongwan.webp" alt="Dongwan Yoo"
                  class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
             <h4 class="text-xl font-semibold mb-1">Dongwan Yoo</h4>
