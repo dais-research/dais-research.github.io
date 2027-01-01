@@ -244,7 +244,11 @@ sections:
                  class="hover:underline">GitHub ↗</a>
             </p>
           </div>
+        </div>
 
+        ### 이전 구성원
+
+        <div class="media-wide flex flex-wrap justify-center gap-10 mt-6">
           <div class="text-center w-56">
             <img src="/media/authors/dongwan.webp" alt="유동완"
                  class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
@@ -279,11 +283,7 @@ sections:
                  class="hover:underline">GitHub ↗</a>
             </p>
           </div>
-        </div>
 
-        ### 이전 구성원
-
-        <div class="media-wide flex flex-wrap justify-center gap-10 mt-6">
           <div class="text-center w-56">
             <img src="/media/authors/hyoeun.webp" alt="최효은"
                  class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />

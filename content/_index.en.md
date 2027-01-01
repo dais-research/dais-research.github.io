@@ -217,24 +217,6 @@ sections:
 
         <div class="media-wide flex flex-wrap justify-center gap-10 mt-6 mb-12">
           <div class="text-center w-56">
-            <img src="/media/authors/yunyeong.webp" alt="Yunyeong Ju"
-                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
-            <h4 class="text-xl font-semibold mb-1">Yunyeong Ju</h4>
-            <p class="text-sm opacity-75 mb-2">Research Intern <span class="nowrap">(2026-07 – 2026-12)</span></p>
-            <p class="text-sm">
-              Korea University of Technology and Education (KOREATECH)<br/>
-              <span class="opacity-75">Computer Vision</span>
-            </p>
-            <p class="text-sm mt-2 opacity-75">
-              Industry-Academia-Research Collaboration Excellence Award, ACK 2026
-            </p>
-            <p class="text-sm mt-2">
-              <a href="https://github.com/dragonju02" target="_blank" rel="noopener"
-                 class="hover:underline">GitHub ↗</a>
-            </p>
-          </div>
-
-          <div class="text-center w-56">
             <img src="/media/authors/jinsu.webp" alt="Jinsu Kim"
                  class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
             <h4 class="text-xl font-semibold mb-1">Jinsu Kim</h4>
@@ -245,21 +227,6 @@ sections:
             </p>
             <p class="text-sm mt-2">
               <a href="https://github.com/dev-jake-kim" target="_blank" rel="noopener"
-                 class="hover:underline">GitHub ↗</a>
-            </p>
-          </div>
-
-          <div class="text-center w-56">
-            <img src="/media/authors/dongwan.webp" alt="Dongwan Yoo"
-                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
-            <h4 class="text-xl font-semibold mb-1">Dongwan Yoo</h4>
-            <p class="text-sm opacity-75 mb-2">Research Intern <span class="nowrap">(2026-07 – 2026-12)</span></p>
-            <p class="text-sm">
-              Chungnam National University<br/>
-              <span class="opacity-75">LLM Architecture · Machine Unlearning</span>
-            </p>
-            <p class="text-sm mt-2">
-              <a href="https://github.com/peradura" target="_blank" rel="noopener"
                  class="hover:underline">GitHub ↗</a>
             </p>
           </div>
@@ -282,6 +249,39 @@ sections:
             </p>
             <p class="text-sm mt-2">
               <a href="https://github.com/hekengi" target="_blank" rel="noopener">GitHub ↗</a>
+            </p>
+          </div>
+
+          <div class="text-center w-56">
+            <img src="/media/authors/yunyeong.webp" alt="Yunyeong Ju"
+                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
+            <h4 class="text-xl font-semibold mb-1">Yunyeong Ju</h4>
+            <p class="text-sm opacity-75 mb-2">Research Intern <span class="nowrap">(2026-07 – 2026-12)</span></p>
+            <p class="text-sm">
+              Korea University of Technology and Education (KOREATECH)<br/>
+              <span class="opacity-75">Computer Vision</span>
+            </p>
+            <p class="text-sm mt-2 opacity-75">
+              Industry-Academia-Research Collaboration Excellence Award, ACK 2026
+            </p>
+            <p class="text-sm mt-2">
+              <a href="https://github.com/dragonju02" target="_blank" rel="noopener"
+                 class="hover:underline">GitHub ↗</a>
+            </p>
+          </div>
+
+          <div class="text-center w-56">
+            <img src="/media/authors/dongwan.webp" alt="Dongwan Yoo"
+                 class="rounded-full w-32 h-32 object-cover mx-auto mb-4 shadow-md" />
+            <h4 class="text-xl font-semibold mb-1">Dongwan Yoo</h4>
+            <p class="text-sm opacity-75 mb-2">Research Intern <span class="nowrap">(2026-07 – 2026-12)</span></p>
+            <p class="text-sm">
+              Chungnam National University<br/>
+              <span class="opacity-75">LLM Architecture · Machine Unlearning</span>
+            </p>
+            <p class="text-sm mt-2">
+              <a href="https://github.com/peradura" target="_blank" rel="noopener"
+                 class="hover:underline">GitHub ↗</a>
             </p>
           </div>
         </div>
